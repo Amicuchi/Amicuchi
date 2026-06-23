@@ -15,10 +15,10 @@ const anderson = {
   code: ["Javascript"],
   passion: "Solving problems through technology",
   specialty: "Front-end Development",
-  education: "Bachelor in IT (in progress)",
-  work: "Technical Designer at the Forensic Police",
+  education: "Bachelor in Computer Engineering (in progress)",
+  work: "Technical Drawer at the Forensic Police",
   lookingFor: "Collaborating on projects with HTML, CSS, JavaScript and React",
-  askMeAbout: ["Web development", "UI/UX", "Project Management", "tech trends"],
+  askMeAbout: ["Web development", "UI/UX", "Project Management", "Tech Trends"],
   technologies: {
     frontEnd: {
       js: ["React"],
@@ -52,7 +52,6 @@ const anderson = {
 ![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&style=plastic&logo=react&logoColor=black)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&style=plastic&logo=nodedotjs&logoColor=white)
 ![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&style=plastic&logo=express&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&style=plastic&logo=bootstrap&logoColor=white)
 
 ### Database
 
