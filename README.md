@@ -81,7 +81,6 @@ const anderson = {
 <div align="center">
 
 [![Focus Feed](https://github-readme-stats.vercel.app/api/pin/?username=amicuchi&repo=BlogFocusFeed&theme=react)](https://github.com/Amicuchi/BlogFocusFeed)
-[![Cesta Viva](https://github-readme-stats.vercel.app/api/pin/?username=amicuchi&repo=CestaViva&theme=react)](https://github.com/Amicuchi/CestaViva)
 [![Destiny Numbers](https://github-readme-stats.vercel.app/api/pin/?username=amicuchi&repo=Destiny-Numbers&theme=react)](https://github.com/Amicuchi/Destiny-Numbers)
 
 </div>
